@@ -3,9 +3,9 @@
 This test suite was created to characterize the behavior of Clojure JVM and provide a compliance test suite for other Clojure dialects.
 The test suite tries to cover all of the `clojure.core` functions and some highly used non-core libraries (e.g., `clojure.string`).
 
-Currently, this project is owned by [`jank`](https://github.com/jank-lang/jank), the native code Clojure dialect.
-As we build it up and prove jank's readiness, we also create value for the rest of the Clojure community.
-As it currently stands, jank isn't able to run `clojure.test` yet, so we're just focusing on building out the test cases for now.
+Currently, this project is owned by [`ClojureNative`](https://github.com/clojurenative/clojurenative), the native code Clojure dialect.
+As we build it up and prove ClojureNative's readiness, we also create value for the rest of the Clojure community.
+As it currently stands, ClojureNative isn't able to run `clojure.test` yet, so we're just focusing on building out the test cases for now.
 
 ## How To Contribute
 

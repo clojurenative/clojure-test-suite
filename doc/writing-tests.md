@@ -39,7 +39,7 @@ For this section, we assume:
 ### Selecting a Function to Test
 
 First, you'll need to select a Clojure function to test.
-You can select a currently-untested function by browsing the [Issues section](https://github.com/jank-lang/clojure-test-suite/issues) of the Clojure Test Suite project on Github.
+You can select a currently-untested function by browsing the [Issues section](https://github.com/clojurenative/clojure-test-suite/issues) of the Clojure Test Suite project on Github.
 Look for issues that are named with a Clojure function (e.g., `clojure.core/foo`).
 When a PR is merged it adds tests for a given function and the corresponding issue will be closed.
 
@@ -180,10 +180,10 @@ Here are some things to do and think about when you're writing tests.
    You don't need to cover invalid arities; the runtime checks that for us.
 2. Think about the functionality implemented by this function.
    Fundamentally, what is this function supposed to do?
-3. Look up the function at [clojuredocs.org](clojuredocs.org).
+3. Look up the function at [clojuredocs.org](https://clojuredocs.org/).
    Read through the documentation string to make sure you understand exactly what the function does and what it *promises*.
    You need to ensure that you test the *promise*.
-4. Review the examples on the [clojuredocs.org](clojuredocs.org) page for the function.
+4. Review the examples on the [clojuredocs.org](https://clojuredocs.org/) page for the function.
    That might give you some ideas of tests that would exercise the functionality.
 5. Write test cases that exercise that base functionality.
    These are the common cases.
@@ -287,4 +287,3 @@ Be aware of these issues.
 ## Resources
 
 * `#clojure-test-suite` on [Clojurians Slack](https://clojurians.slack.com)
-* [clojuredocs.org](https://clojuredocs.org)

@@ -3,16 +3,16 @@ Thanks for your interest in contributing! ❤️
 
 ## Code of Conduct
 This project, and everyone participating, in it is governed by the
-[jank Code of Conduct](https://github.com/jank-lang/jank/blob/main/CODE_OF_CONDUCT.md).
+[ClojureNative Code of Conduct](https://github.com/clojurenative/clojurenative/blob/main/CODE_OF_CONDUCT.md).
 By participating, you are expected to uphold this code.
 
 ## How to get support or ask questions
 Overall, the [#clojure-test-suite Slack channel](https://clojurians.slack.com/archives/C0A2CQQQVPB) is the
 best place to ask questions to the community. If you can't/won't use Slack,
-[Github Issues](https://github.com/jank-lang/clojure-test-suite/issues) is the next best place to ask.
+[Github Issues](https://github.com/clojurenative/clojure-test-suite/issues) is the next best place to ask.
 
 ## How to add new tests
-Please read this [very helpful guide](https://github.com/jank-lang/clojure-test-suite/blob/main/doc/writing-tests.md).
+Please read this [very helpful guide](https://github.com/clojurenative/clojure-test-suite/blob/main/doc/writing-tests.md).
 
 ## AI-assisted contribution policy
 All external contributions must exclusively be created by humans.
