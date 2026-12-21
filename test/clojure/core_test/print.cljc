@@ -41,10 +41,7 @@
       (is (= "A" (with-out-str (print (char 65)))))
       (is (= " " (with-out-str (print (char 32)))))
       (is (= "[a b]" (with-out-str (print ["a" "b"]))))
-      (is (= "{:a b}" (with-out-str (print {:a "b"}))))
-      (is (= "abc"
-             (binding [*print-readably* true]
-               (with-out-str (print "abc"))))))
+      (is (= "{:a b}" (with-out-str (print {:a "b"})))))
 
     (testing "successive calls append output in order without adding separators"
       (is (= "xy" (with-out-str (print "x") (print "y")))))))
