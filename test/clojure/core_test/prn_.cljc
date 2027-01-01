@@ -1,4 +1,6 @@
-(ns clojure.core-test.prn
+; The trailing - is needed here since `prn.cljc` is not a valid file name on Windows.
+; https://www.meziantou.net/reserved-filenames-on-windows-con-prn-aux-nul.htm
+(ns clojure.core-test.prn-
   (:require [clojure.test :refer [are deftest is testing]]
             [clojure.core-test.portability #?(:cljs :refer-macros :default :refer) [when-var-exists]]))
 
